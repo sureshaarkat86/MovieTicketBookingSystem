@@ -2,7 +2,6 @@
 using MOVIETICKETBOOKINGSYSTEM.Interfaces;
 using MOVIETICKETBOOKINGSYSTEM.Models;
 using MOVIETICKETBOOKINGSYSTEM.Services;
-
 namespace MOVIETICKETBOOKINGSYSTEM;
 
 public static class Program
@@ -31,6 +30,7 @@ public static void Main()
         Console.WriteLine("4. View Booking History");
         Console.WriteLine("5. Exit");
         Console.WriteLine("6. Search Movie");
+        Console.WriteLine("7. Cancel Ticket");
         Console.Write("Choose Option : ");
 
             // int choice = Convert.ToInt32(Console.ReadLine());
@@ -66,6 +66,9 @@ switch (choice)
             case 6:
                 SearchMovie();
                 break;
+            case 7:
+                 CancelTicket();
+                 break;
             default:
                 Console.WriteLine("Invalid Option");
                 break;
@@ -187,7 +190,17 @@ static void SearchMovie()
     }
 }
 
+static void CancelTicket()
+{
+    Console.Write("\nEnter Booking ID: ");
 
+    int bookingId =
+        Convert.ToInt32(Console.ReadLine());
+
+    CancelTicketService cancelService = new();
+
+    cancelService.CancelTicket(bookingId);
+}
 static void ViewCustomers()
 {
     Console.WriteLine("\nCustomers");
