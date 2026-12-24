@@ -5,14 +5,14 @@ using MOVIETICKETBOOKINGSYSTEM.Services;
 
 namespace MOVIETICKETBOOKINGSYSTEM;
 
-public class Program
+public static class Program
 {
-static List<Movie> movies = new();
-static List<Theater> theaters = new();
-static List<Show> shows = new();
-static List<Customer> customers = new();
+static readonly List<Movie> movies = [];
+static readonly List<Theater> theaters = [];
+static readonly List<Show> shows = [];
+static readonly List<Customer> customers = [];
 
-static FileService fileService = new();
+static readonly FileService fileService = new();
 
 public static void Main()
 {
@@ -34,9 +34,16 @@ public static void Main()
 
         Console.Write("Choose Option : ");
 
-        int choice = Convert.ToInt32(Console.ReadLine());
+            // int choice = Convert.ToInt32(Console.ReadLine());
+           string? input = Console.ReadLine();
 
-        switch (choice)
+if (!int.TryParse(input, out int choice))
+{
+    Console.WriteLine("Please enter a valid number.");
+    continue;
+}
+
+switch (choice)
 
         {
             case 1:
@@ -54,12 +61,9 @@ public static void Main()
             case 4:
                 fileService.DisplayBookingHistory();
                 break;
-
-               
             case 5:
                 Console.WriteLine("Application Closed");
                 return;
-
             default:
                 Console.WriteLine("Invalid Option");
                 break;
@@ -253,16 +257,14 @@ static void BookTicket()
             notificationService =
             new EmailNotificationService();
 
-        Booking booking =
-            new Booking(
+        Booking booking = new(
                 new Random().Next(1000, 9999),
                 customer,
                 selectedShow,
                 ticketCount,
                 amount);
-
         BookingService bookingService =
-            new BookingService(
+            new(
                 paymentService,
                 notificationService,
                 fileService);

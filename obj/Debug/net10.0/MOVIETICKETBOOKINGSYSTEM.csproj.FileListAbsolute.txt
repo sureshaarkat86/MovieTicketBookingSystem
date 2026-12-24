@@ -1,0 +1,15 @@
+c:\Users\sures\OneDrive\Desktop\Dot net\MovieTicketBookingSystem\bin\Debug\net10.0\MOVIETICKETBOOKINGSYSTEM.exe
+c:\Users\sures\OneDrive\Desktop\Dot net\MovieTicketBookingSystem\bin\Debug\net10.0\MOVIETICKETBOOKINGSYSTEM.deps.json
+c:\Users\sures\OneDrive\Desktop\Dot net\MovieTicketBookingSystem\bin\Debug\net10.0\MOVIETICKETBOOKINGSYSTEM.runtimeconfig.json
+c:\Users\sures\OneDrive\Desktop\Dot net\MovieTicketBookingSystem\bin\Debug\net10.0\MOVIETICKETBOOKINGSYSTEM.dll
+c:\Users\sures\OneDrive\Desktop\Dot net\MovieTicketBookingSystem\bin\Debug\net10.0\MOVIETICKETBOOKINGSYSTEM.pdb
+c:\Users\sures\OneDrive\Desktop\Dot net\MovieTicketBookingSystem\obj\Debug\net10.0\MOVIETICKETBOOKINGSYSTEM.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\sures\OneDrive\Desktop\Dot net\MovieTicketBookingSystem\obj\Debug\net10.0\MOVIETICKETBOOKINGSYSTEM.AssemblyInfoInputs.cache
+c:\Users\sures\OneDrive\Desktop\Dot net\MovieTicketBookingSystem\obj\Debug\net10.0\MOVIETICKETBOOKINGSYSTEM.AssemblyInfo.cs
+c:\Users\sures\OneDrive\Desktop\Dot net\MovieTicketBookingSystem\obj\Debug\net10.0\MOVIETICKETBOOKINGSYSTEM.csproj.CoreCompileInputs.cache
+c:\Users\sures\OneDrive\Desktop\Dot net\MovieTicketBookingSystem\obj\Debug\net10.0\MOVIETICKETBOOKINGSYSTEM.sourcelink.json
+c:\Users\sures\OneDrive\Desktop\Dot net\MovieTicketBookingSystem\obj\Debug\net10.0\MOVIETICKETBOOKINGSYSTEM.dll
+c:\Users\sures\OneDrive\Desktop\Dot net\MovieTicketBookingSystem\obj\Debug\net10.0\refint\MOVIETICKETBOOKINGSYSTEM.dll
+c:\Users\sures\OneDrive\Desktop\Dot net\MovieTicketBookingSystem\obj\Debug\net10.0\MOVIETICKETBOOKINGSYSTEM.pdb
+c:\Users\sures\OneDrive\Desktop\Dot net\MovieTicketBookingSystem\obj\Debug\net10.0\MOVIETICKETBOOKINGSYSTEM.genruntimeconfig.cache
+c:\Users\sures\OneDrive\Desktop\Dot net\MovieTicketBookingSystem\obj\Debug\net10.0\ref\MOVIETICKETBOOKINGSYSTEM.dll
