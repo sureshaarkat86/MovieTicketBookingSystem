@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MOVIETICKETBOOKINGSYSTEM")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+badbb0b9c2b53bcb899a7b9b9308e51f53d3560e")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cfa9a54c5f6479ef827f379509b82bc1b35ea9cd")]
 [assembly: System.Reflection.AssemblyProductAttribute("MOVIETICKETBOOKINGSYSTEM")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MOVIETICKETBOOKINGSYSTEM")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
