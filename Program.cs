@@ -20,7 +20,6 @@ public static void Main()
     LoadTheaters();
     LoadShows();
     LoadCustomers();
-
     while (true)
     {
         Console.WriteLine("\n================================");
@@ -31,7 +30,7 @@ public static void Main()
         Console.WriteLine("3. Book Ticket");
         Console.WriteLine("4. View Booking History");
         Console.WriteLine("5. Exit");
-
+        Console.WriteLine("6. Search Movie");
         Console.Write("Choose Option : ");
 
             // int choice = Convert.ToInt32(Console.ReadLine());
@@ -63,7 +62,10 @@ switch (choice)
                 break;
             case 5:
                 Console.WriteLine("Application Closed");
-                return;
+                break;
+            case 6:
+                SearchMovie();
+                break;
             default:
                 Console.WriteLine("Invalid Option");
                 break;
@@ -157,6 +159,34 @@ static void ViewMovies()
             $"{movie.Id} | {movie.Title} | {movie.Language} | {movie.Duration} | ₹{movie.TicketPrice}");
     }
 }
+
+static void SearchMovie()
+{
+    Console.Write("\nEnter Movie Name: ");
+    string movieName = Console.ReadLine() ?? "";
+
+    var result = movies
+        .Where(m => m.Title.Contains(
+            movieName,
+            StringComparison.OrdinalIgnoreCase))
+        .ToList();
+
+    if (result.Count > 0)
+    {
+        Console.WriteLine("\nMovies Found:");
+
+        foreach (var movie in result)
+        {
+            Console.WriteLine(
+                $"{movie.Id} | {movie.Title} | {movie.Language}");
+        }
+    }
+    else
+    {
+        Console.WriteLine("Movie Not Found");
+    }
+}
+
 
 static void ViewCustomers()
 {
